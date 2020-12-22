@@ -42,9 +42,8 @@ The `src` directory contains the following modules.
 ## Details 
 
 ### Contents
-1. [Buffer pool](#buffer-pool)
-2. [Accessing blocks in the buffer](#accessing-blocks-in-the-buffer)
-3. [Relations and Heaps](#relations-and-heaps)
+1. [Database buffer](#database-buffer)
+2. [Relations and Heaps](#relations-and-heaps)
 
 ### Database buffer
 Jin, like other disk-oriented databases, implements a database buffer. The 
